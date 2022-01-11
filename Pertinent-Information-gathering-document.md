@@ -2,6 +2,10 @@
 | SI.NO|COMPONENTS OR PARTS|MECHANISM\WORKING PRINCIPLE|LINKS|
 |-----|-------------------|---------------------------|-----|
 |1.  | Arduino UNO, MLX90614, 128*32 OLED display ,adafruit standard LCD 16*2|WORKS ON  LCD/OLED AND USED TO MEASURE BODY TEMPERATURE IN CELSIUS AND FARENHEIT|https://create.arduino.cc/projecthub   https://www.youtube.com/watch?v=NzMncrfZAmU   https://www.youtube.com/watch?v=0iNoJzhLny0
-
+| sl.no. | Components or parts used | Mechanism\working principle | links |
+| ------ | ------------------------ | --------------------------- | ------|
+| |
+| 02 | Arduino Nano R3 | Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. | https://www.electronicscomp.com/arduino-nano-3.0-development-board?gclid=EAIaIQobChMIx9yS0I-q9QIVggsrCh26fAYJEAQYAyABEgIE_PD_BwE |
+| 03 | Resistor 1k,10k ohm | Resistors are electronic components which have a specific, never-changing electrical resistance. The resistor's resistance limits the flow of electrons through a circuit. | https://www.amazon.in/GoBagee%C2%AE-BRANDED-carbon-resistor-Tolerance/dp/B094725XFJ/ref=asc_df_B094725XFJ/?tag=googleshopdes-21&linkCode=df0&hvadid=397006679227&hvpos=&hvnetw=g&hvrand=18296119462485301370&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=pla-1397980100114&psc=1&ext_vrnc=hi |
 # |OBJECTIVES|CONSTRAINTS|FUNCTION|
 |----------|-----------|--------|
