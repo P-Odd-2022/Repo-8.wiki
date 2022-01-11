@@ -8,5 +8,7 @@
 | 02 | Arduino Nano R3 | Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. | https://www.electronicscomp.com/arduino-nano-3.0-development-board?gclid=EAIaIQobChMIx9yS0I-q9QIVggsrCh26fAYJEAQYAyABEgIE_PD_BwE |
 | 03 | Resistor 1k,10k ohm | Resistors are electronic components which have a specific, never-changing electrical resistance. The resistor's resistance limits the flow of electrons through a circuit. | https://www.amazon.in/GoBagee%C2%AE-BRANDED-carbon-resistor-Tolerance/dp/B094725XFJ/ref=asc_df_B094725XFJ/?tag=googleshopdes-21&linkCode=df0&hvadid=397006679227&hvpos=&hvnetw=g&hvrand=18296119462485301370&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=pla-1397980100114&psc=1&ext_vrnc=hi |
 |4.|Arduino UNO, SG90 Micro-servo motor, IR proximity sensor, jumper wires| The IR sensor detects the infrared energy emitted from one's body heat and triggers the process to dispense the fluid.|https://create.arduino.cc/projecthub/shafeeqahamed1178/ir-based-touchless-hand-sanitizer-942139 https://www.youtube.com/watch?v=gFkE2m8VRtI https://www.youtube.com/watch?v=ZhpxzzYQIQA |
-# |OBJECTIVES|CONSTRAINTS|FUNCTION|
+
+
+|OBJECTIVES|CONSTRAINTS|FUNCTION|
 |----------|-----------|--------|
