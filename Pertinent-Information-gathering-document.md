@@ -30,6 +30,6 @@ _DRAWBACKS:cost is high_
 
 |OBJECTIVES|CONSTRAINTS|FUNCTION|
 |----------|-----------|--------|
-|Measure the temperature |Results in 5 seconds|Alert at highertemperature|
-|Automatic device|Cost of machine within 2000||
+|Measure the body  temperature in celsius or farenheit |Results in 5 seconds|Alert at highertemperature ,|
+|it is a contactless ,Automatic device|Cost of machine within 2000||
 |user friendly|Work 10 hours continously||
