@@ -11,22 +11,23 @@
 |4. |Emotion detection| source: kaggle.com| machine  learning/ deep learning. Image processing, Feature extraction and Feature classification. Analyse and understand human nonverbal signs such as facial expression, body language, gestures and voice tones to assess their emotional state.(accuracy is around 72%)|https://www.youtube.com/watch?v=Bb4Wvl57LIk https://towardsdatascience.com/emotion-detection-a-machine-learning-project-f7431f652b1f |
  
 ## RELATED IMAGES.
-# 1.ARDUINO UNO
+# 1.ARDUINO UNO.
 
 ![arduino](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg)
-# 2.ESP32 CAM
+# 2.USB Camera.
 
 ![USB CAMERA](https://www.e-consystems.com/images/see3cam/see3cam-cu81/ar0821-usb-camera-connected-with-typec-cable-zoom.jpg)
 
+# 3.ESP32 CAM.
 
 ![ESP32 CAM MODULE](https://i0.wp.com/dronebotworkshop.com/wp-content/uploads/2020/05/ESP32-CAM-pinouts.jpeg?resize=750%2C422&ssl=1)
 
-# 3.MICRO SERVER
+# 3.MICRO SERVER.
 ![SG90 micro servo motor](https://5.imimg.com/data5/VU/KQ/MY-41573657/sg90-9g-micro-servo-motor-500x500.jpg)
 
-# 4.BREAD BOARD
+# 4.BREAD BOARD.
 ![breadboard](https://cdn-learn.adafruit.com/guides/images/000/001/436/medium800thumb/halfbb_640px.gif)
 
-# 5.JUMPER WIRE 
+# 5.JUMPER WIRE.
 ![jumper wire](https://5.imimg.com/data5/SELLER/Default/2020/10/NB/SG/ND/3266212/male-to-female-dupont-line-40-pin-500x500.jpg)
 
