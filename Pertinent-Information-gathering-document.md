@@ -22,12 +22,12 @@
 
 ![ESP32 CAM MODULE](https://i0.wp.com/dronebotworkshop.com/wp-content/uploads/2020/05/ESP32-CAM-pinouts.jpeg?resize=750%2C422&ssl=1)
 
-# 3.MICRO SERVER.
+# 4.MICRO SERVER.
 ![SG90 micro servo motor](https://5.imimg.com/data5/VU/KQ/MY-41573657/sg90-9g-micro-servo-motor-500x500.jpg)
 
-# 4.BREAD BOARD.
+# 5.BREAD BOARD.
 ![breadboard](https://cdn-learn.adafruit.com/guides/images/000/001/436/medium800thumb/halfbb_640px.gif)
 
-# 5.JUMPER WIRE.
+# 6.JUMPER WIRE.
 ![jumper wire](https://5.imimg.com/data5/SELLER/Default/2020/10/NB/SG/ND/3266212/male-to-female-dupont-line-40-pin-500x500.jpg)
 
