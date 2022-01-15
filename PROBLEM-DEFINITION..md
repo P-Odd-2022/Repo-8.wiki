@@ -46,14 +46,16 @@ An interactive system which detects and recognizes the faces of people.
 ###  List of constraints.
 
          Table 4: Identified Constraints.
+
 |Sl No.| Constraints| 
 |------|------------|
 
 ## 1.5 ESTABLISH FUNCTIONS.
  
+### List of functions
+
          Table 5: Identified Functions.
 
-### List of functions
 |Sl No.| Functions|
 |------|----------|
 
