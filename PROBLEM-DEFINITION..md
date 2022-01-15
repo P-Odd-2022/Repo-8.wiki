@@ -1,0 +1,53 @@
+# NEED STATEMENT
+An interactive system which detects and recognizes the faces of people.
+
+## 1.1 Question and Answers.
+            
+       table 1: basic questions and answers about the project.
+
+|Sl No.| Question |Answer | Category (Objective/Function/Constraint) |
+|------|----------|-------|------------------------------------------|
+|1.|Should the machine be automatic or semiautomatic or manual?| The machine should be automatic| Objective |
+|2.|What should the cost of machine be?| under 4000 Rs | Constrain|
+|3.|Should the machine be portable or stationary?| it should be portable| Objective|
+|4.|What should the machine do?| It should detect and acknowledge the human face| Function|
+|5.|Is it user-friendly and reliable | Yes| Objective |
+|6.|What should be the weight of the machine?|500 g| Constraints|
+|7.|What should be the size of machine?| 
+|8.|How many people should it recognize at a time?| It should recognize one person at a time| constraints|
+|9.|How long should the machine work| it should work 24hours continuosly | constraint|
+|10.|How much time should it take to recognize a person's face?| 3 to 5 seconds| Constraints |
+|11.|How should the device acknowledge the identified person?| voice command or display the name| Objective|
+ 
+
+## 1.2 BASIC SERVEY AND REQUIREMENTS.
+      
+       Table 2: Observation from literature survey.
+
+|Sl No.| Observations from surveys| Requirements |
+|------|--------------------------|--------------|
+|1.|cost |below 4000 Rs|
+|2.|wieght| 500g|
+|3.|size| 1ft *1ft *1st* |
+|4.|software| face processing through OPENCV coding application required PYTHON or C++|
+|5.|camera|ESP32 CAM|
+
+## 1.3 IDENTIFYING CLIENT'S OBJECTIVES.
+ 
+### List of Objectives.
+  
+        Table 3: Objectives identified.
+
+|Sl No.| Objectives|
+|------|-----------|
+
+## 1.4 IDENTIFY CONSTRAINTS.
+
+###  List of constraints.
+
+         Table 4: Identified Constraints.
+|Sl No.| Constraints| 
+|------|------------|
+
+
+
