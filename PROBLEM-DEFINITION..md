@@ -13,7 +13,7 @@ An interactive system which detects and recognizes the faces of people.
 |4.|What should the machine do?| It should detect and acknowledge the human face| Function|
 |5.|Is it user-friendly and reliable | Yes| Objective |
 |6.|What should be the weight of the machine?|500 g| Constraints|
-|7.|What should be the size of machine?| 1ft*1ft*1st*| Constraints|
+|7.|What should be the size of machine?| 1ft*1ft*1st| Constraints|
 |8.|How many people should it recognize at a time?| It should recognize one person at a time| constraints|
 |9.|How long should the machine work| it should work 24hours continuosly | constraint|
 |10.|How much time should it take to recognize a person's face?| 3 to 5 seconds| Constraints |
@@ -28,7 +28,7 @@ An interactive system which detects and recognizes the faces of people.
 |------|--------------------------|--------------|
 |1.|cost |below 4000 Rs|
 |2.|wieght| 500g|
-|3.|size| 1ft *1ft *1st* |
+|3.|size| 1ft *1ft *1st| 
 |4.|software| face processing through OPENCV coding application required PYTHON or C++|
 |5.|camera|ESP32 CAM|
 
