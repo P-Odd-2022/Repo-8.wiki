@@ -29,7 +29,7 @@ An interactive system which detects and recognizes the faces of people.
 |1.|cost |below 4000 Rs|
 |2.|wieght| 500g|
 |3.|size| 1ft *1ft *1st| 
-|4.|software| face processing through OPENCV coding application required PYTHON or C++|
+|4.|software| face processing through OPENCV and coding application required: PYTHON or C++|
 |5.|camera|ESP32 CAM|
 
 ## 1.3 IDENTIFYING CLIENT'S OBJECTIVES.
