@@ -1,9 +1,9 @@
 # NEED STATEMENT
-An interactive system which detects and recognizes the faces of people.
+_An interactive system which detects and recognizes the faces of people._
 
 ## 1.1 Question and Answers.
             
-       table 1: basic questions and answers about the project.
+       table 1: Basic questions and answers about the project.
 
 |Sl No.| Question |Answer | Category (Objective/Function/Constraint) |
 |------|----------|-------|------------------------------------------|
@@ -26,11 +26,11 @@ An interactive system which detects and recognizes the faces of people.
 
 |Sl No.| Observations from surveys| Requirements |
 |------|--------------------------|--------------|
-|1.|cost |below 4000 Rs|
-|2.|wieght| 500g|
-|3.|size| 1ft *1ft *1ft| 
-|4.|software| face processing through OPENCV and coding application required: PYTHON or C++|
-|5.|camera|ESP32 CAM|
+|1.|Cost |below 4000 Rs|
+|2.|Wieght| 500g|
+|3.|Size| 1ft *1ft *1ft| 
+|4.|Software| face processing through OPENCV and coding application required: PYTHON or C++|
+|5.|Camera|ESP32 CAM|
 
 ## 1.3 IDENTIFYING CLIENT'S OBJECTIVES.
  
@@ -40,6 +40,11 @@ An interactive system which detects and recognizes the faces of people.
 
 |Sl No.| Objectives|
 |------|-----------|
+|1.|
+|2.|
+|3.|
+|4.|
+|5.|
 
 ## 1.4 IDENTIFY CONSTRAINTS.
 
@@ -49,6 +54,11 @@ An interactive system which detects and recognizes the faces of people.
 
 |Sl No.| Constraints| 
 |------|------------|
+|1.|
+|2.|
+|3.|
+|4.|
+|5.|
 
 ## 1.5 ESTABLISH FUNCTIONS.
  
@@ -58,6 +68,10 @@ An interactive system which detects and recognizes the faces of people.
 
 |Sl No.| Functions|
 |------|----------|
-
+|1.|
+|2.|
+|3.|
+|4.|
+|5.|
 
 
