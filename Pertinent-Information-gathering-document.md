@@ -1,6 +1,6 @@
 # NEED STATEMENT:INTERACTIVE SYSTEMS 
- # FACE DETECTION AND RECOGNITION:
-           # It is a simple project that detect human faces and identifies based on series in set of data base.
+ ## FACE DETECTION AND RECOGNITION:
+              It is a simple project that detect human faces and identifies based on series in set of data base.
 
   ##  INFORMATION COLLECTED BY VARIOUS SOURCES
 | SI.NO|PROJECT NAME|COMPONENTS OR PARTS|MECHANISM\WORKING PRINCIPLE|LINKS|
