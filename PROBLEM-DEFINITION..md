@@ -57,11 +57,14 @@ PROBLEM DEFINITION 1.1: A System which detects and recognizes the face, It shoul
 
 |Sl No.| Constraints| 
 |------|------------|
-|1.|it should cost below 4000 |
-|2.|size of machine should be 1ft*1ft*1ft|
-|3.|it should continously work for 24hrs|
-|4.|it should recognize face within 5 sec|
-|5.|it should weight around 500grams|
+|1.|It should cost below 4000 |
+|2.|Size of machine should be 1ft*1ft*1ft|
+|3.|It should continously work for 24hrs|
+|4.|It should recognize one person at a time|
+|4.|It should recognize the face within 5 sec|
+|5.|It should weight around 500grams|
+
+PROBLEM DEFINITION 1.2: A system which detects and recognizes the face, It should be automatic, portable, user-friendly and reliable. The machine should be under the budget of Rs 4000/- and should be of the size 1ft* 1ft* 1ft. It should work continously for 24 hours and should be able to recognize one person/face at a time. The time taken to recognize a face should be within 5 seconds. and the machine should weight around 500 grams.
 
 ## 1.5 ESTABLISH FUNCTIONS.
  
