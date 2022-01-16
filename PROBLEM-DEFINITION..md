@@ -72,7 +72,7 @@ _An interactive system which detects and recognizes the faces of people._
 |2.|it collects information from given set of database and display their respective names within few seconds|
 
 
-# # 1.6   Problem Definition:
+# # 1.6  PROBLEM DEFINITION :
        "Face recoginition system" is an automatic device that detects human faces and recognize it from given set of data in our database .After detection of faces its displays their respective names .
   
 
