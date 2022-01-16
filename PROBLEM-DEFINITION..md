@@ -43,7 +43,10 @@ _An interactive system which detects and recognizes the faces of people._
 |1.|machine should be automatic|
 |2.|it should  display the name|
 |3.|it should recognize faces|
-|4.|
+|4.|Portable|
+|5.|Userfriendly and reliable|
+
+PROBLEM DEFINITION 1.1: A System which detects and recognizes the face, It should be automatic, potable, user-friendly and reliable.
 
 
 ## 1.4 IDENTIFY CONSTRAINTS.
@@ -73,7 +76,7 @@ _An interactive system which detects and recognizes the faces of people._
 
 
 # # 1.6  PROBLEM DEFINITION :
-       "Face recoginition system" is an automatic device that detects human faces and recognize it from given set of data in our database .After detection of faces its displays their respective names .
+       "Face recognition system" is an automatic device that detects human faces and recognize it from given set of data in our database .After detection of faces its displays their respective names .
   
 
 
