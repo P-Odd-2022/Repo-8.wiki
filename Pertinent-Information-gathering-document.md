@@ -14,20 +14,40 @@
 # 1.ARDUINO UNO.
 
 ![arduino](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg)
+
+
+*Arduino Uno is a microcontroller board based on the ATmega328P. It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button.
+
+ 
 # 2.USB Camera.
 
 ![USB CAMERA](https://www.e-consystems.com/images/see3cam/see3cam-cu81/ar0821-usb-camera-connected-with-typec-cable-zoom.jpg)
+
+*The USB camera module is a general-purpose camera control board designed for both PCs and embedded systems like the ARM, Raspberry Pi, Odroid, and similar hardware. It supports almost all parallel interface image sensors and many MIPI camera sensors, including both global and rolling shutter sensors
+
 
 # 3.ESP32 CAM.
 
 ![ESP32 CAM MODULE](https://i0.wp.com/dronebotworkshop.com/wp-content/uploads/2020/05/ESP32-CAM-pinouts.jpeg?resize=750%2C422&ssl=1)
 
+*The ESP32-CAM is a small size, low power consumption camera module based on ESP32. It comes with an OV2640 camera and provides onboard TF card slot. The ESP32-CAM can be widely used in intelligent IoT applications such as wireless video monitoring, WiFi image upload, QR identification
+
+
 # 4.MICRO SERVER.
 ![SG90 micro servo motor](https://5.imimg.com/data5/VU/KQ/MY-41573657/sg90-9g-micro-servo-motor-500x500.jpg)
+
+*A microserver (micro-server) is a small form-factor system-on-a-chip (SoC) server. Microservers are less expensive and have less processing power than traditional enterprise-class rack servers. 
+
 
 # 5.BREAD BOARD.
 ![breadboard](https://cdn-learn.adafruit.com/guides/images/000/001/436/medium800thumb/halfbb_640px.gif)
 
+*A breadboard is a rectangular plastic board with a bunch of tiny holes in it. These holes let you easily insert electronic components to prototype (meaning to build and test an early version of) an electronic circuit, like this one with a battery, switch, resistor, and an LED (light-emitting diode).
+
+
+
 # 6.JUMPER WIRE.
 ![jumper wire](https://5.imimg.com/data5/SELLER/Default/2020/10/NB/SG/ND/3266212/male-to-female-dupont-line-40-pin-500x500.jpg)
+
+*Jumper wires typically come in three versions: male-to-male, male-to-female and female-to-female. The difference between each is in the end point of the wire. Male ends have a pin protruding and can plug into things, while female ends do not and are used to plug things into
 
