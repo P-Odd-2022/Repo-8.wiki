@@ -61,8 +61,8 @@ PROBLEM DEFINITION 1.1: A System which detects and recognizes the face, It shoul
 |2.|Size of machine should be 1ft*1ft*1ft|
 |3.|It should continously work for 24hrs|
 |4.|It should recognize one person at a time|
-|4.|It should recognize the face within 5 sec|
-|5.|It should weight around 500grams|
+|5.|It should recognize the face within 5 sec|
+|6.|It should weight around 500grams|
 
 PROBLEM DEFINITION 1.2: A system which detects and recognizes the face, It should be automatic, portable, user-friendly and reliable. The machine should be under the budget of Rs 4000/- and should be of the size 1ft* 1ft* 1ft. It should work continously for 24 hours and should be able to recognize one person/face at a time. The time taken to recognize a face should be within 5 seconds. and the machine should weight around 500 grams.
 
@@ -78,8 +78,8 @@ PROBLEM DEFINITION 1.2: A system which detects and recognizes the face, It shoul
 |2.|it collects information from given set of database and display their respective names within few seconds|
 
 
-# # 1.6  PROBLEM DEFINITION :
-       "Face recognition system" is an automatic device that detects human faces and recognize it from given set of data in our database .After detection of faces its displays their respective names .
+ PROBLEM DEFINITION 1.3: A face recognition system which is automatic, portable, user-friendly and reliable. The machine should be under the budget of Rs 4000/- and should be of the size 1ft* 1ft* 1ft. It should be able to work continuosly for 24 hours and should be able to recognize one person/face at a time. The time taken to recognize a face should be within 5 seconds. and the machine should weight around 500 grams. The machine should detect the face , collect the information from given set of database and display their respective names within few seconds.
+       
   
 
 
