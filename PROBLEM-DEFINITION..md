@@ -40,11 +40,11 @@ _An interactive system which detects and recognizes the faces of people._
 
 |Sl No.| Objectives|
 |------|-----------|
-|1.|
-|2.|
-|3.|
+|1.|machine should be automatic|
+|2.|it should  display the name|
+|3.|it should recognize faces|
 |4.|
-|5.|
+
 
 ## 1.4 IDENTIFY CONSTRAINTS.
 
@@ -54,11 +54,11 @@ _An interactive system which detects and recognizes the faces of people._
 
 |Sl No.| Constraints| 
 |------|------------|
-|1.|
-|2.|
-|3.|
-|4.|
-|5.|
+|1.|it should cost below 4000 |
+|2.|size of machine should be 1ft*1ft*1ft|
+|3.|it should continously work for 24hrs|
+|4.|it should recognize face within 5 sec|
+|5.|it should weight around 500grams|
 
 ## 1.5 ESTABLISH FUNCTIONS.
  
@@ -68,10 +68,13 @@ _An interactive system which detects and recognizes the faces of people._
 
 |Sl No.| Functions|
 |------|----------|
-|1.|
-|2.|
-|3.|
-|4.|
-|5.|
+|1.|it has to detect human face|
+|2.|it collects information from given set of database and display their respective names within few seconds|
+
+
+# # 1.6   Problem Definition:
+       "Face recoginition system" is an automatic device that detects human faces and recognize it from given set of data in our database .After detection of faces its displays their respective names .
+  
+
 
 
