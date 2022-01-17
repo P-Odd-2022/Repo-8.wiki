@@ -16,11 +16,13 @@
 * IMAGE PROCESSING SOFTWARE : MICROSOFT COMPUTER VISION API
 
 
-# MODEL 03 (Using USB CAMERA.)
+# MODEL 03 (Using WIFI CAMERA.)
 
 ![MODEL 3](https://github.com/P-Odd-2022/Repo-8/blob/main/wiki_images/20220117_140736.jpg)
+* CAMERA : WIFI CAMERA
+* CODIND SOFTWARE :
 
-CAMERA USB
+
 # MODEL 04 (Using ESP32 CAMERA.)
 
 ![MODEL 4](https://github.com/P-Odd-2022/Repo-8/blob/main/wiki_images/20220117_140713.jpg)
