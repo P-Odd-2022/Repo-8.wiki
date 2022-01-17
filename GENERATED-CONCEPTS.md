@@ -1,10 +1,18 @@
-# MODEL 01 (USING ESP-32 CAMERA )
+# MODEL 01 (Using ESP-32 CAMERA.)
 
 
-# MODEL 02(USING USB CAMERA AND ARDUINO )
+![MODEL 1](https://github.com/P-Odd-2022/Repo-8/blob/main/wiki_images/IMG-20220117-WA0033.jpg)
 
 
-# MODEL03 (USING USB CAMERA )
+# MODEL 02(Using USB CAMERA AND ARDUINO.)
+
+![MODEL 2](https://github.com/P-Odd-2022/Repo-8/blob/main/wiki_images/IMG-20220117-WA0032.jpg)
+
+# MODEL 03 (Using USB CAMERA.)
+
+![MODEL 3](https://github.com/P-Odd-2022/Repo-8/blob/main/wiki_images/20220117_140736.jpg)
 
 
+# MODEL 04 (Using ESP32 CAMERA.)
 
+![MODEL 4](https://github.com/P-Odd-2022/Repo-8/blob/main/wiki_images/20220117_140713.jpg)
