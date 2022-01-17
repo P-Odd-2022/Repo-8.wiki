@@ -1,6 +1,6 @@
 | DESIGN OBJECTIVE | WEIGHT | MODEL-1 | MODEL-2 | MODEL-3 |MODEL-4 |
 |------------------|--------|---------|---------|---------|--------|
-| COST |
-| AVAILABILITY |
-| USER FREINDLY  |
-|SPEED OF EXECUTION|
+| COST | 2|
+| AVAILABILITY | 4|
+| USER FREINDLY  | 3|
+|SPEED OF EXECUTION| 1|
