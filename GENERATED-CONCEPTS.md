@@ -3,16 +3,19 @@
 
 ![MODEL 1](https://github.com/P-Odd-2022/Repo-8/blob/main/wiki_images/IMG-20220117-WA0033.jpg)
 
+CAMERA ESP32 : CODING PYTHON :IMAGE PROCESSING SOFTWARE OPENCV.
 
 # MODEL 02(Using USB CAMERA AND ARDUINO.)
 
 ![MODEL 2](https://github.com/P-Odd-2022/Repo-8/blob/main/wiki_images/IMG-20220117-WA0032.jpg)
 
+CAMERA USB CAMERA : CODING C++ : IMAGE PROCESSING SOFTWARE MICROSOFT COMPUTER VISION API :
+
 # MODEL 03 (Using USB CAMERA.)
 
 ![MODEL 3](https://github.com/P-Odd-2022/Repo-8/blob/main/wiki_images/20220117_140736.jpg)
 
-
+CAMERA USB
 # MODEL 04 (Using ESP32 CAMERA.)
 
 ![MODEL 4](https://github.com/P-Odd-2022/Repo-8/blob/main/wiki_images/20220117_140713.jpg)
