@@ -78,13 +78,15 @@ _A system which detects and recognizes the face, It should be automatic, portabl
 
 |Sl No.| Functions|
 |------|----------|
-|1.|it has to detect human face|
-|2.|it collects information from given set of database and display their respective names within few seconds|
-
+|1.|Detecting human face|
+|2.|Processing the detected face|
+|3.|Skin segmentation|
+|4.|matching the detected image with uploaded database|
+|5.|Acknowledging the identified face.|
 
 ### PROBLEM DEFINITION 1.3: 
 
-_A face recognition system which is automatic, portable, user-friendly and reliable. The machine should be under the budget of Rs 4000/- and should be of the size 1ft* 1ft* 1ft. It should be able to work continuosly for 24 hours and should be able to recognize one person/face at a time. The time taken to recognize a face should be within 5 seconds. and the machine should weight around 500 grams. The machine should detect the face , collect the information from given set of database and display their respective names within few seconds._
+_A face recognition system which is automatic, portable, user-friendly and reliable. The machine should be under the budget of Rs 4000/- and should be of the size 1ft* 1ft* 1ft. It should be able to work continuosly for 24 hours and should be able to recognize one person/face at a time. The time taken to recognize a face should be within 5 seconds. and the machine should weight around 500 grams. The machine should detect the face , process the detected face and do skin segmentation, match the detected image with uploaded database and acknowledge the identified face._
        
   
 
