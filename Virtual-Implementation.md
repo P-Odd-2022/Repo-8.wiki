@@ -8,4 +8,4 @@
 |5.|body of the robot|foam/acrylic||1(60.96x60.96x0.032)cm|cutting,joining|
 |6.|legs |foam/acrylic||1(60.96x60.96x0.032)cm|cutting,joining|
 |7.|hands|foam/acrylic||1(60.96x60.96x0.032)cm|cutting,joining|
-|8.|nut and bolt| stainless steel|----||
+|8.|nut and bolt| stainless steel|----|10|
