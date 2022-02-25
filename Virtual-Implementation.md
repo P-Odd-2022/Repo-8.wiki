@@ -9,3 +9,4 @@
 |6.|legs |foam/acrylic||1(60.96x60.96x10)cm|cutting,joining|
 |7.|hands|foam/acrylic||1(60.96x60.96x10)cm|cutting,joining|
 |8.|nut and bolt| stainless steel|----|10|
+|9.|LCD|||16cm×2cm||
