@@ -3,14 +3,14 @@
 |-----|----------|-----------------------------------------|-------------|--------------------|---------------------------------------|
 |  1.|Microcontroller|Arduino Mega |AT-2560|1|----|
 |2.|ESP-32 camera| ----|    |1|-----|
-|3.|Micro servo motor|------|SG90|1|----|
-|4.|Head of the robot|Foam||600cmsq| cutting, joining|
-|5.|body of the robot|foam||1134cmsq|cutting,joining|
-|6.|legs |foam and acrylic||1200cmsq+25cmsq|cutting,joining|
-|7.|hands|acrylic||15cmx15cmx3mm(170cmsq)|cutting,joining|
-|8.|nut and bolt| stainless steel|----|10|
-|9.|LCD|16*2||(12.2x4.4x13.6)mm||
-|10.|adapter|----|5v,1A,50-60hz|||
+|3.|Micro servo motor|------| Tower Pro SG-90|1|----|
+|4.|Head of the robot|Foam|----|600cmsq| cutting, joining|
+|5.|Body of the robot|Foam|-----|1134cmsq|cutting,joining|
+|6.|Legs |Foam and Acrylic|1200cmsq+25cmsq|cutting,joining|
+|7.|Hands|Acrylic||15cmx15cmx3mm(170cmsq)|cutting, joining|
+|8.|Nut and Bolt| Stainless steel|----|10|---|
+|9.|LCD|16*2||(12.2x4.4x13.6)mm|----|
+|10.|Adapter|----|5v,1A,50-60hz|1|-----|
 
 
 
