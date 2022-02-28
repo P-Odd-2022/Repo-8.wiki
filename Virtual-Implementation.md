@@ -11,3 +11,8 @@
 |8.|nut and bolt| stainless steel|----|10|
 |9.|LCD|16*2||(12.2x4.4x13.6)mm||
 |10.|adapter|----|12v,2.0A,50-60hz|||
+
+
+
+FLOWCHART.
+![FLOWCHART](https://github.com/P-Odd-2022/Repo-8/blob/main/wiki_images/flowchartengexp0.6.jpg)
