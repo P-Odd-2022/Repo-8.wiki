@@ -10,7 +10,7 @@
 |7.|hands|acrylic||170cmsq|cutting,joining|
 |8.|nut and bolt| stainless steel|----|10|
 |9.|LCD|16*2||(12.2x4.4x13.6)mm||
-|10.|adapter|----|12v,2.0A,50-60hz|||
+|10.|adapter|----|5v,1A,50-60hz|||
 
 
 
