@@ -14,7 +14,8 @@
 
 
 
-FLOWCHART
+# FLOWCHART.
 ![FLOWCHART](https://github.com/P-Odd-2022/Repo-8/blob/main/wiki_images/flowchartengexp0.6.jpg)
 
-Circuit
+# CIRCUIT.
+![circuit](https://github.com/P-Odd-2022/Repo-8/blob/main/wiki_images/Screenshot%20(16).2.0.png)
