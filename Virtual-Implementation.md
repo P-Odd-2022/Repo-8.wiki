@@ -17,4 +17,4 @@
 FLOWCHART
 ![FLOWCHART](https://github.com/P-Odd-2022/Repo-8/blob/main/wiki_images/flowchartengexp0.6.jpg)
 
-BATTERY 
+Circuit
